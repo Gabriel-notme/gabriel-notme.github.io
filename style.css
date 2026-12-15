@@ -1,0 +1,60 @@
+/* Kexin Jiang · academic homepage */
+:root{color-scheme:light;--ink:#162e40;--text:#243d4d;--accent:#00665e;--muted:#4a646c;--rule:#ceddd9;--display:Georgia,"Times New Roman","Songti SC","SimSun",serif}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:68rem;padding:0 clamp(1.2rem,5vw,4rem);color:var(--text);background:#fdfcf9;font:1.075rem/1.75 "Segoe UI",system-ui,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.24em}
+a:hover{color:#984621}
+a:focus-visible{outline:2px solid #99521b;outline-offset:4px}
+h1,h2,h3,p,figure{margin:0}
+header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.15rem 0;border-top:4px solid var(--accent);border-bottom:1px solid var(--rule)}
+.mast{display:flex;gap:.78rem;align-items:center;color:var(--ink);font:1.18rem var(--display)}
+.mast svg{width:2.05rem;height:2.05rem;color:var(--accent)}
+nav, .links{display:flex;align-items:baseline;flex-wrap:wrap;gap:.6rem 1.35rem}
+nav,footer,.links,.date,figcaption,.venue{font-size:.95rem}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav .lang{border-left:1px solid var(--rule);padding-left:1.2rem}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(9rem,22%);gap:clamp(2.2rem,6vw,5rem);padding:clamp(2rem,5vw,3.6rem) 0;align-items:center}
+h1,h2,h3{font-family:var(--display);line-height:1.23;font-weight:normal;color:var(--ink);text-wrap:balance}
+h1{font-size:clamp(2.7rem,5vw,3.65rem);letter-spacing:-.03em}
+h1 span{font-size:.53em;color:var(--muted);display:inline-block;white-space:nowrap;letter-spacing:0;margin-inline-start:.3em}
+:lang(zh-CN) h1{letter-spacing:.035em}
+:lang(zh-CN) h1 span{letter-spacing:-.02em}
+.affiliation{margin-top:.65rem;line-height:1.55;color:var(--muted);font-size:1.03rem}
+.affiliation a{color:inherit}
+.bio{margin:1.15rem 0 1.3rem;max-width:38em}
+.links a{overflow-wrap:anywhere}
+.portrait{display:block;width:100%;height:auto;aspect-ratio:4/5;object-position:center 26%;object-fit:cover;background:#fff;outline:1px solid var(--rule);outline-offset:4px}
+#papers{padding:1.85rem 0 2.2rem;border-top:1px solid var(--rule)}
+h2{font-size:1.55rem;margin-bottom:1.45rem}
+article{display:grid;grid-template-columns:minmax(0,1fr) minmax(11rem,24%);gap:clamp(1.5rem,5vw,4.5rem);align-items:start}
+.date{color:var(--accent);font-weight:600;letter-spacing:.02em}
+h3{font-size:clamp(1.4rem,2.5vw,1.75rem);margin:.45rem 0 .75rem}
+h3 a{color:var(--ink);text-decoration:none}
+h3 a:hover{text-decoration:underline}
+.venue, figcaption, footer{color:var(--muted)}
+.venue{font-family:var(--display);font-size:1.05rem;line-height:1.4}
+.summary{font-size:1.02rem;margin:.87rem 0 1.05rem}
+figure{margin-top:1.2rem;align-self:center}
+figure img{width:100%;height:auto;display:block}
+figcaption{text-align:center;font-size:.86rem;line-height:1.55;margin-top:.8rem}
+footer{border-top:1px solid var(--rule);padding:1.25rem 0 2rem;display:flex;justify-content:space-between;gap:.6rem 1rem;flex-wrap:wrap}
+@media(max-width:42rem){
+  body{font-size:1.02rem}
+  header{gap:.5rem}
+  .mast{font-size:1.05rem;gap:.4rem}
+  nav{gap:.5rem .9rem}
+  nav .lang{padding-left:.85rem}
+  .intro{grid-template-columns:minmax(0,1fr) 25%;gap:1rem;align-items:start;padding:2rem 0}
+  .identity{display:contents}
+  h1{font-size:clamp(2.05rem,7.5vw,2.6rem)}
+  h1 span{display:block;font-size:1.3rem;margin:.3rem 0 0}
+  .affiliation{font-size:.96rem}
+  .bio,.intro .links{grid-column:1/-1;margin:0}
+  .portrait{grid-column:2;grid-row:1;align-self:center}
+  article{display:block}
+  figure{max-width:13rem;margin:1.7rem auto 0}
+  .links{gap:.45rem 1rem}
+}
+@media(max-width:26rem){.mast svg{width:1.65rem}.mast{font-size:.98rem}nav{font-size:.88rem}nav .lang{padding-left:.55rem}nav{gap:.6rem}}
+@media print{body{background:white}header,footer,figure{display:none}.portrait{max-width:9rem}a{color:var(--ink);text-decoration:none}}
